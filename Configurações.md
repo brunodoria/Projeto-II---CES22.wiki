@@ -1,0 +1,1 @@
+O arquivo config.py contém alguns parâmetros globais utilizados no programa. Basta alterá-los caso seja necessária alguma modificação.
