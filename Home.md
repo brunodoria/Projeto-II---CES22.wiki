@@ -1,5 +1,3 @@
-Welcome to the Projeto-II---CES22 wiki!
-
 Doctor Planning
 
 A aplicação Doctor Planning foi pensada para renovar a interação de agendamento de consultas/procedimentos em hospitais, clínicas ou
