@@ -4,6 +4,11 @@ Essencialmente, foram utilizados arquivos .json (**J**ava**S**cript **O**bject *
 
 Os usuários estão indicados no arquivo _users.json_, basta seguir o modelo já existente para adicionar mais usuários. Percebe-se que, por simplicidade, tem-se acesso explícito às senhas; no caso de futuras atualizações pode-se ativar o uso da função "_hash_password(str)", no arquivo authentication.py, assim haverá maior confidencialidade.
 
+Lembrando que no atual exemplo o acesso será por: 
+   a_username/a_password
+ou
+   admin/b_password
+
 ***
 # Eventos
 
